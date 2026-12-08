@@ -1,96 +1,64 @@
-# 👋 Hey, I'm Chimey Hak!
+# Hi, I'm Chimey! 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=IT+Engineering+Student;Aspiring+Software+Developer;Tech+%26+Innovation+Enthusiast;Learning+Something+New+Every+Day" alt="Typing SVG"/>
-</p>
+### IT Engineering Student | Beginner Developer
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:6D28D9,100:0F172A&height=150&section=header"/>
-</p>
+I'm an Information Technology Engineering student at the **Royal University of Phnom Penh (RUPP)**, Cambodia.
 
-<p align="center">
-  <b>Building ideas into reality, one line of code at a time.</b>
-</p>
+I enjoy learning programming, exploring new technologies, and building projects that solve real-world problems.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/University-RUPP-8B5CF6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Field-IT%20Engineering-A78BFA?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Location-Cambodia-7C3AED?style=for-the-badge"/>
-</p>
+- 🎓 Studying IT Engineering at RUPP
+- 💻 Learning programming and web development
+- 🤖 Interested in AI and robotics
+- 🎨 Exploring UI/UX design
+- 🌱 Improving my skills one step at a time
 
 ---
 
-## 💫 About Me
+## 🛠️ Technologies & Tools
 
-I'm an **Information Technology Engineering student** at the Royal University of Phnom Penh (RUPP), Cambodia.
+**Programming Languages**
 
-I'm passionate about technology, programming, robotics, and creating digital solutions that make a positive impact on people's lives.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-- 🎓 Studying Information Technology Engineering
-- 💻 Interested in Software and Web Development
-- 🤖 Exploring Artificial Intelligence and Robotics
-- 🎨 Interested in UI/UX Design
-- 🌱 Always learning and improving my skills
-- 🚀 Enjoy participating in technology competitions and teamwork
+**Tools**
 
----
-
-## 🛠️ Tech Stack & Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,html,css,vscode,git,github,arduino&theme=dark"/>
-</p>
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 My Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 🌊 SROKSAFE
 
-<h3 align="center">🌊 SROKSAFE</h3>
+An AI-powered public safety and transportation app concept designed to provide flood information, road conditions, weather updates, and community reports in Cambodia.
 
-<p align="center"><b>AI-Powered Public Safety Platform</b></p>
+### ✈️ VEAYOGO
 
-A platform concept connecting flood information, road conditions, weather updates, and community reports to help people travel more safely in Cambodia.
+A tourism discovery app concept that helps people explore destinations, discover local experiences, and plan trips around Cambodia.
 
-<p align="center">
-<img src="https://img.shields.io/badge/AI-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/Maps-6366F1?style=flat-square"/>
-<img src="https://img.shields.io/badge/Open_Data-8B5CF6?style=flat-square"/>
-</p>
+---
 
-</td>
-<td width="50%" valign="top">
+## 📚 Currently Learning
 
-<h3 align="center">✈️ VEAYOGO</h3>
-
-<p align="center"><b>Cambodia Tourism Discovery App</b></p>
-
-A tourism application concept that helps local and international visitors discover destinations, explore experiences, and plan journeys around Cambodia.
-
-<p align="center">
-<img src="https://img.shields.io/badge/Tourism-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/AI-6366F1?style=flat-square"/>
-<img src="https://img.shields.io/badge/Mobile_App-8B5CF6?style=flat-square"/>
-</p>
-
-</td>
-</tr>
-</table>
+- Python Programming
+- C++ Programming
+- Web Development
+- Artificial Intelligence
+- UI/UX Design
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=hakchimey&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hakchimey&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA"/>
-</p>
-
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=hakchimey&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=hakchimey&show_icons=true&theme=blueberry&hide_border=true"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hakchimey&layout=compact&theme=blueberry&hide_border=true"/>
 </p>
 
 ---
@@ -98,38 +66,17 @@ A tourism application concept that helps local and international visitors discov
 ## 🐍 My Contribution Journey
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hakchimey/hakchimey/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%"/>
+  <img src="https://raw.githubusercontent.com/hakchimey/hakchimey/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
 </p>
 
 ---
 
-## 🌱 Currently Learning
+## 📫 Contact Me
 
-- Python Programming
-- C++ Programming
-- Web Development
-- Artificial Intelligence
-- UI/UX Design
-- Software Engineering
-
----
-
-## 📫 Let's Connect!
-
-<p align="center">
-  <a href="https://github.com/hakchimey">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+- GitHub: [@hakchimey](https://github.com/hakchimey)
 
 ---
 
 <p align="center">
-  <i>"I am happy when I can improve myself just 1% every day."</i>
-</p>
-
-<h3 align="center">✨ Thanks for visiting my profile! ✨</h3>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:6D28D9,100:0F172A&height=100&section=footer"/>
+  💙 Thanks for visiting my profile!
 </p>
